@@ -11,11 +11,11 @@ inside PRTG:
 
 ##Install Instructions
 ###Pre-requisites
-* Ensure you have the sensor host service application installed, and configured correctly.
+* Ensure you have the sensor host service application installed, and configured correctly (follow the guide [here](https://github.com/rossdargan/PRTG-Sensors/wiki/Install-the-Sensor-Host)).
 * Ensure the server you have the sensor host installed on has the drobo dashboard installed, and that you can see your drobo from there.
 
 ###Step 1
-Build the project located here: https://github.com/rossdargan/PRTG-Sensors/tree/master/Sensors/DroboSensor
+Build the project located here: (DroboSensor)[https://github.com/rossdargan/PRTG-Sensors/tree/master/Sensors/DroboSensor]
 
 There are currently no binaries available - but ping me a message here http://twitter.com/@rossdargan and I'll send some to you.
 
