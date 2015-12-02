@@ -13,6 +13,7 @@ inside PRTG:
 ###Pre-requisites
 * Ensure you have the sensor host service application installed, and configured correctly (follow the guide [here](https://github.com/rossdargan/PRTG-Sensors/wiki/Install-the-Sensor-Host)).
 * Ensure the server you have the sensor host installed on has the drobo dashboard installed, and that you can see your drobo from there.
+* This has _only_ been tested on a drobo FS. I believe it will work on drobos of a simmilar age but I'm not sure about newer drobos yet (please help test it!)
 
 ###Step 1
 Build the project located here: [DroboSensor](https://github.com/rossdargan/PRTG-Sensors/tree/master/Sensors/DroboSensor)
