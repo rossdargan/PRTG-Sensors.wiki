@@ -5,5 +5,5 @@ This application is designed to make it easy to host microservice style PRTG sen
 To install the sensor host please follow the [instructions here](/Install-the-Sensor-Host)
 
 ##Sensors
-* [Drobo](/Drobo-Sensor)
-* [APC UPS](/APC-UPS-Sensor-%5BALPHA%5D)
+* [Drobo](Drobo-Sensor)
+* [APC UPS](APC-UPS-Sensor-%5BALPHA%5D)
