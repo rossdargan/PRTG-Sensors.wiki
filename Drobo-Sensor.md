@@ -36,4 +36,4 @@ Wait a few minutes and refresh the page, ensure it correctly displays your drobo
 Add a 'Http Data Advanced' sensor to your prtg install, and set the url to the microservice address
 
 ##Step 6
-Wait for the prove to update, and check again that the data matches the dashboard correctly
+Wait for the probe to update, and check again that the data matches the dashboard correctly
